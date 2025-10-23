@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contoh Event JavaScript</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <h1>💡 Contoh Event JavaScript</h1>
+  <p>Event adalah peristiwa yang terjadi di halaman web yang bisa dideteksi oleh JavaScript.</p>
+
+  <section id="mouse-events">
+    <h2>1. Mouse Events</h2>
+    <button id="clickBtn">Klik Saya</button>
+    <button id="dblBtn">Klik Ganda</button>
+    <div id="hoverBox">Arahkan kursor ke sini</div>
+  </section>
+
+  <section id="keyboard-events">
+    <h2>2. Keyboard Events Keydown</h2>
+    <input type="text" id="keyInput" placeholder="Ketik sesuatu...">
+    <p id="keyOutput"></p>
+  </section>
+
+  <section id="form-events">
+    <h2>3. Form Events</h2>
+    <form id="demoForm">
+      <input type="text" id="nama" placeholder="Nama kamu" required>
+      <select id="warna">
+        <option value="">Pilih warna</option>
+        <option value="merah">Merah</option>
+        <option value="biru">Biru</option>
+        <option value="hijau">Hijau</option>
+      </select>
+      <button type="submit">Kirim</button>
+    </form>
+    <p id="formOutput"></p>
+  </section>
+
+  <section id="window-events">
+    <h2>4. Window Events</h2>
+    <p id="resizeInfo">Ubah ukuran jendela untuk melihat event resize.</p>
+    <p id="scrollInfo">Scroll halaman untuk melihat event scroll.</p>
+  </section>
+
+  <section id="handling">
+    <h2>5. Cara Menangani Event</h2>
+    <button onclick="alert('Ini inline handler')">Inline Handler</button>
+    <button id="fileHandlerBtn">File Handler</button>
+    <button id="addListenerBtn">addEventListener()</button>
+  </section>
+
+  <section id="event-object">
+    <h2>6. Event Object</h2>
+    <button id="eventObjBtn">Klik untuk lihat event</button>
+    <pre id="eventObjOutput"></pre>
+  </section>
+
+
+
+  <section id="contoh-kasus">
+    <h2>8. Contoh Kasus: Mengubah Warna Teks</h2>
+    <p id="textChange">Teks ini akan berubah warna</p>
+    <button id="changeColorBtn">Ubah Warna</button>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
